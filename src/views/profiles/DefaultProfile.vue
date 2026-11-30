@@ -6,9 +6,9 @@ defineProps<{ user: User }>()
 <template>
   <div class="default-profile">
     <h1>Страница в разработке</h1>
-    <img :src="user.avatar" class="avatar" />
+    <img :src="user.avatar" :alt="`Аватар ${user.fullName}`" class="avatar" />
     <p>Для пользователя <strong>{{ user.fullName }}</strong> еще не создан уникальный дизайн.</p>
-    <p>Телефон: {{ user.phone }}</p>
+    <p>GitHub: <a :href="user.githubUrl" target="_blank" rel="noopener noreferrer">{{ user.githubUrl.replace('https://', '') }}</a></p>
   </div>
 </template>
 

@@ -40,8 +40,10 @@ defineProps<{ user: User }>()
       
       
       <div class="contact">
-        <span>Мой номер для связи:</span>
-        <strong>{{ user.phone }}</strong>
+        <span>Мой GitHub: </span>
+        <a :href="user.githubUrl" target="_blank" rel="noopener noreferrer">
+          {{ user.githubUrl.replace('https://', '') }}
+        </a>
       </div>
     </div>
   </div>
@@ -200,6 +202,9 @@ defineProps<{ user: User }>()
   border-left: 4px solid #3b82f6;
   border-radius: 4px;
 }
+
+.contact a { color: #1d4ed8; font-weight: 700; overflow-wrap: anywhere; }
+.contact a:focus-visible { outline: 2px solid #1d4ed8; outline-offset: 3px; }
 
 
 @media (max-width: 768px) {

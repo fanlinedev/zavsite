@@ -1,20 +1,13 @@
 <script setup lang="ts">
-import { useRouter } from 'vue-router'
 import { users } from '../data/user'
 import UserCard from '../components/UserCard.vue'
-
-const router = useRouter()
-
-function goToUser(id: number) {
-  router.push(`/user/${id}`)
-}
 </script>
 
 <template>
   <main class="home-page">
     <header class="page-header">
       <h1>Команда разработчиков</h1>
-      <p class="subtitle">Наши учатсники</p>
+      <p class="subtitle">Наши участники</p>
     </header>
     
     
@@ -23,8 +16,8 @@ function goToUser(id: number) {
         v-for="person in users" 
         :key="person.id"
         :fullName="person.fullName"
-        :phone="person.phone"
-        @select="goToUser(person.id)" 
+        :github-url="person.githubUrl"
+        :to="person.to"
       />
     </div>
   </main>
@@ -62,7 +55,7 @@ h1 {
 
 .cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
   gap: 1.5rem; 
 }
 </style>
