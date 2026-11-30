@@ -1,38 +1,43 @@
 export interface User {
   id: number
   fullName: string
-  phone: string
+  githubUrl: string
   avatar: string
   componentName: string
+  to: string
 }
 
 export const users: User[] = [
-  { 
-    id: 1, 
-    fullName: 'Тихонов Марк Артемович', 
-    phone: '+7 (912) 111-22-33',
+  {
+    id: 1,
+    fullName: 'Тихонов Марк Артемович',
+    githubUrl: 'https://github.com/Fan5ku',
     avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Mark',
-    componentName: 'MarkProfile' 
+    componentName: 'MarkProfile',
+    to: '/user/1',
   },
-  { 
-    id: 2, 
-    fullName: 'Теплякова Валерия Викторовна', 
-    phone: '+7 (923) 222-33-44',
+  {
+    id: 2,
+    fullName: 'Теплякова Валерия Викторовна',
+    githubUrl: 'https://github.com/schuylrs88',
     avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Valeria',
-    componentName: 'DefaultProfile' 
+    componentName: 'DefaultProfile',
+    to: '/user/2',
   },
-  { 
-    id: 3, 
-    fullName: 'Сибирев Валерий Михайлович', 
-    phone: '+7 (934) 333-44-55',
-    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Valeriy',
-    componentName: 'DefaultProfile' 
-  },
-  { 
-    id: 4, 
-    fullName: 'Касихин Артем Максимович', 
-    phone: '+7 (945) 444-55-66',
+  {
+    id: 4,
+    fullName: 'Касихин Артем Максимович',
+    githubUrl: 'https://github.com/artemia-ai',
     avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Artem',
-    componentName: 'DefaultProfile' 
+    componentName: 'DefaultProfile',
+    to: '/user/4',
+  },
+  {
+    id: 3,
+    fullName: 'Сибирев Валерий Михайлович',
+    githubUrl: 'https://github.com/fanlinedev',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Valeriy',
+    componentName: 'ValeriyProfile',
+    to: '/valeriy-sibirev',
   },
 ]

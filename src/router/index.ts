@@ -14,6 +14,12 @@ const router = createRouter({
       name: 'user-detail',
       component: () => import('../views/UserDetailVIew.vue'),
       props: true 
+    },
+    {
+      path: '/valeriy-sibirev',
+      name: 'valeriy-sibirev',
+      component: () => import('../views/UserDetailVIew.vue'),
+      props: { id: '3' }
     }
   ]
 })
