@@ -21,8 +21,8 @@ export const users: User[] = [
     fullName: 'Теплякова Валерия Викторовна',
     githubUrl: 'https://github.com/schuylrs88',
     avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Valeria',
-    componentName: 'DefaultProfile',
-    to: '/user/2',
+    componentName: 'LeraProfile',
+    to: '/teplyakova-lera',
   },
   {
     id: 4,
