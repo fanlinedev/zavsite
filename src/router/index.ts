@@ -20,6 +20,12 @@ const router = createRouter({
       name: 'valeriy-sibirev',
       component: () => import('../views/UserDetailVIew.vue'),
       props: { id: '3' }
+    },
+    {
+      path: '/teplyakova-lera',
+      name: 'teplyakova-lera',
+      component: () => import('../views/UserDetailVIew.vue'),
+      props: { id: '2' }
     }
   ]
 })
