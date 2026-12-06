@@ -29,7 +29,7 @@ export const users: User[] = [
     fullName: 'Касихин Артем Максимович',
     githubUrl: 'https://github.com/artemia-ai',
     avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Artem',
-    componentName: 'DefaultProfile',
+    componentName: 'ArtemProfile',
     to: '/user/4',
   },
   {
